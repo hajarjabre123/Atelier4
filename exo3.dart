@@ -13,3 +13,9 @@ class Compte {
     }
   }
 }
+
+void main() {
+  Compte compte1 = Compte("hajar2341", 35000.0);
+  compte1.depot(22500.0);
+  print(" le solde est ${compte1.solde}");
+}
