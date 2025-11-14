@@ -6,4 +6,10 @@ class Compte {
   String get solde {
     return " $_solde \$";
   }
+
+  void depot(double montant) {
+    if (montant > 0) {
+      _solde += montant;
+    }
+  }
 }
